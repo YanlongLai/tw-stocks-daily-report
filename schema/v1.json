@@ -48,6 +48,11 @@
           "description": "Report date in YYYY-MM-DD format",
           "examples": ["2026-05-04"]
         },
+        "market_session_date": {
+          "type": "string",
+          "format": "date",
+          "description": "TW session (YYYY-MM-DD) the report's daily moves describe. Before 14:30 Taipei this is the previous session; compare with each ticker's price_change_session."
+        },
         "tickers": {
           "type": "array",
           "items": { "type": "string" },
@@ -115,8 +120,18 @@
           "description": "Company Chinese name"
         },
         "price_change_pct": {
-          "type": "number",
-          "description": "Day-over-day price change percentage"
+          "type": ["number", "null"],
+          "description": "Move from the previous TW session's close to price_change_session's close, in percent. null when the previous session's bar is missing (never a multi-session move); price_change_quality.null_reasons says why."
+        },
+        "price_change_session": {
+          "type": ["string", "null"],
+          "format": "date",
+          "description": "TW session (YYYY-MM-DD) whose close price_change_pct and price_changes end at. A report published before 14:30 Taipei carries the previous session."
+        },
+        "price_change_quality": {
+          "type": "object",
+          "additionalProperties": true,
+          "description": "How price_changes were anchored: basis (sessions), session, base_sessions per window, null_reasons per null window (missing_session:<date>, insufficient_history, ...)."
         },
         "price_changes": {
           "type": "object",
