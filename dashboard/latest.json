@@ -1,11 +1,11 @@
 {
-  "hash": "d3175f617d7516f9bdceb02c98eaf6099bf146a21e4991224b324446f7938754",
+  "hash": "c2e4c4d1387465c1343452bd86ef9bed6964ce80457d8910f9bb05ce74dbf336",
   "schema_version": "1.2.0",
-  "report_date": "2026-12-02",
-  "generated_at_utc": "2026-12-02T08:38:38Z",
-  "publication_slot": "tw-final",
+  "report_date": "2026-12-03",
+  "generated_at_utc": "2026-12-03T01:15:18Z",
+  "publication_slot": "tw-open",
   "publication_revision": 1,
-  "publication_run_id": "b7b3acfa-52e6-4f8d-844a-e1b015a9b7e3",
-  "data_url_v2": "dashboard/data-d3175f617d75.json",
+  "publication_run_id": "de028a30-2604-4aad-8134-23141262aa3e",
+  "data_url_v2": "dashboard/data-c2e4c4d13874.json",
   "data_url": "https://raw.githubusercontent.com/YanlongLai/tw-stocks-daily-report/main/dashboard/data.json"
 }
