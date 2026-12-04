@@ -1,7 +1,7 @@
 {
-  "run_id": "03a422dc-40f4-4dfb-b336-b7e2749b9156",
-  "started_at": "2026-12-04T01:05:22.590332+00:00",
-  "finished_at": "2026-12-04T01:18:17.321824+00:00",
+  "run_id": "1551e5ed-5a4f-43e8-919e-b178e31ee0d8",
+  "started_at": "2026-12-04T03:00:43.595169+00:00",
+  "finished_at": "2026-12-04T03:10:16.867063+00:00",
   "tickers_attempted": [
     "2330",
     "2454",
@@ -226,8 +226,8 @@
   },
   "ai_commentary_count": 0,
   "ai_quality": {
-    "status": "pass",
-    "lazy_score": 28,
+    "status": "degraded",
+    "lazy_score": 29,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
@@ -235,11 +235,11 @@
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 0.99,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.545,
-      "validation_reject_rate": 0.03,
+      "anchor_miss_rate": 0.614,
+      "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
-    "validation_rejects": 3,
+    "validation_rejects": 0,
     "vip": {
       "status": "pass",
       "lazy_score": 29,
@@ -250,11 +250,11 @@
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 1.0,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.55,
-        "validation_reject_rate": 0.03,
+        "anchor_miss_rate": 0.62,
+        "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
-      "validation_rejects": 3,
+      "validation_rejects": 0,
       "market": "tw",
       "requested_tickers": [
         "2330",
@@ -581,10 +581,10 @@
     "batch_count": 11,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 29,
-      "p50_duration_ms": 18007.466,
-      "p95_duration_ms": 36250.011,
-      "max_duration_ms": 46615.352,
+      "count": 30,
+      "p50_duration_ms": 19302.663,
+      "p95_duration_ms": 33663.979,
+      "max_duration_ms": 36767.888,
       "timeouts": 1
     },
     "budget_exhausted": false,
@@ -594,10 +594,27 @@
     "repair_attempts": 1,
     "legacy_grounded_fallbacks": {
       "zh": [],
-      "en": []
+      "en": [
+        "6415",
+        "7750",
+        "6531",
+        "1402",
+        "6789",
+        "3532",
+        "2633",
+        "2347",
+        "6805",
+        "6442"
+      ]
     },
     "public_viewpoint_policy": "model-prose-or-legacy-grounded-fallback",
-    "raw_status": "pass",
+    "quality_failures": [
+      {
+        "code": "legacy_grounded_fallback_used",
+        "count": 10
+      }
+    ],
+    "raw_status": "degraded",
     "historical": {
       "status": "stable",
       "sample_count": 70,
@@ -622,11 +639,10 @@
     }
   },
   "sources_status": {
-    "translation": "ok",
-    "finmind": "partial",
+    "translation": "down",
+    "finmind": "down",
     "yfinance": "ok",
-    "twse": "partial",
-    "gemini": "ok",
+    "gemini": "partial",
     "finnhub": "not_used"
   },
   "provider_cache": {
@@ -634,9 +650,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 0,
-    "misses": 612,
-    "writes": 611,
+    "hits": 508,
+    "misses": 102,
+    "writes": 102,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -651,7 +667,7 @@
       "valuation_outlier": 3
     },
     "expected_session": "2026-12-03",
-    "previous_report_date": "2026-12-03",
+    "previous_report_date": "2026-12-04",
     "config_problem": null
   },
   "data_repo_committed": true
