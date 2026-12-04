@@ -20,7 +20,7 @@
     },
     "tickers": {
       "type": "array",
-      "items": { "type": "string", "pattern": "^[0-9]{4,5}$" }
+      "items": { "type": "string", "pattern": "^[0-9]{4,6}$", "description": "TWSE code: 4-digit stocks (2330), 4-6 digit ETFs (0050, 00878, 006208)." }
     },
     "data_coverage": {
       "type": "object",
