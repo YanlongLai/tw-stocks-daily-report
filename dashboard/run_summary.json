@@ -1,7 +1,7 @@
 {
-  "run_id": "d60b2dfc-e8fd-472a-8511-85a7720daf25",
-  "started_at": "2026-12-07T03:01:10.802975+00:00",
-  "finished_at": "2026-12-07T03:11:05.010829+00:00",
+  "run_id": "8649cf2b-a24b-4fe6-b6cf-1c0f4ddab40e",
+  "started_at": "2026-12-07T08:30:24.803625+00:00",
+  "finished_at": "2026-12-07T08:42:26.346062+00:00",
   "tickers_attempted": [
     "2330",
     "2454",
@@ -103,7 +103,11 @@
     "2347",
     "6805",
     "6442",
-    "0050"
+    "0050",
+    "006208",
+    "0056",
+    "00878",
+    "00919"
   ],
   "tickers_succeeded": [
     "2330",
@@ -206,7 +210,11 @@
     "2347",
     "6805",
     "6442",
-    "0050"
+    "0050",
+    "006208",
+    "0056",
+    "00878",
+    "00919"
   ],
   "tickers_failed": [],
   "tickers_recovered": [],
@@ -227,7 +235,7 @@
   "ai_commentary_count": 0,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 31,
+    "lazy_score": 30,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
@@ -235,14 +243,14 @@
       "length_short_rate": 0.0,
       "self_ref_miss_rate": 1.0,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.713,
-      "validation_reject_rate": 0.01,
+      "anchor_miss_rate": 0.638,
+      "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
-    "validation_rejects": 1,
+    "validation_rejects": 0,
     "vip": {
       "status": "pass",
-      "lazy_score": 31,
+      "lazy_score": 29,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
@@ -250,11 +258,11 @@
         "length_short_rate": 0.0,
         "self_ref_miss_rate": 1.0,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.71,
-        "validation_reject_rate": 0.01,
+        "anchor_miss_rate": 0.62,
+        "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
-      "validation_rejects": 1,
+      "validation_rejects": 0,
       "market": "tw",
       "requested_tickers": [
         "2330",
@@ -581,10 +589,10 @@
     "batch_count": 11,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 25,
-      "p50_duration_ms": 21815.856,
-      "p95_duration_ms": 38027.653,
-      "max_duration_ms": 90000.931,
+      "count": 26,
+      "p50_duration_ms": 22415.832,
+      "p95_duration_ms": 45228.139,
+      "max_duration_ms": 48727.387,
       "timeouts": 1
     },
     "budget_exhausted": false,
@@ -623,7 +631,9 @@
   },
   "sources_status": {
     "translation": "ok",
-    "finmind": "ok",
+    "finmind": "partial",
+    "twse": "ok",
+    "yfinance": "ok",
     "gemini": "ok",
     "finnhub": "not_used"
   },
@@ -632,9 +642,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 509,
-    "misses": 101,
-    "writes": 101,
+    "hits": 104,
+    "misses": 536,
+    "writes": 536,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -646,9 +656,9 @@
     "would_block": false,
     "block_reasons": [],
     "counts": {
-      "valuation_outlier": 2
+      "valuation_outlier": 1
     },
-    "expected_session": "2026-12-04",
+    "expected_session": "2026-12-07",
     "previous_report_date": "2026-12-07",
     "config_problem": null
   },
