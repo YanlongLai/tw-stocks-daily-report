@@ -1,7 +1,7 @@
 {
-  "run_id": "f2288811-6ed4-4145-b0f8-8b54eb83762a",
-  "started_at": "2026-12-17T03:05:57.850592+00:00",
-  "finished_at": "2026-12-17T03:18:00.068290+00:00",
+  "run_id": "e8962ac7-43f3-4489-89b7-8b63906cd450",
+  "started_at": "2026-12-17T08:30:26.969126+00:00",
+  "finished_at": "2026-12-17T08:41:40.479749+00:00",
   "tickers_attempted": [
     "2330",
     "2454",
@@ -235,26 +235,30 @@
   "ai_commentary_count": 0,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 18,
+    "lazy_score": 19,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.524,
-      "symbol_absent_rate": 0.952,
-      "wrong_ticker_rate": 0.0,
+      "self_ref_miss_rate": 0.552,
+      "symbol_absent_rate": 1.0,
+      "wrong_ticker_rate": 0.019,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.524,
+      "anchor_miss_rate": 0.552,
       "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
     "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "no_own_reference": 55
+        "names_other_ticker": 2,
+        "no_own_reference": 56
       },
-      "names_other_ticker": []
+      "names_other_ticker": [
+        "0056",
+        "00878"
+      ]
     },
     "vip": {
       "status": "pass",
@@ -264,18 +268,18 @@
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.55,
+        "self_ref_miss_rate": 0.53,
         "symbol_absent_rate": 1.0,
         "wrong_ticker_rate": 0.0,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.55,
+        "anchor_miss_rate": 0.53,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "no_own_reference": 55
+          "no_own_reference": 53
         },
         "names_other_ticker": []
       },
@@ -605,10 +609,10 @@
     "batch_count": 11,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 25,
-      "p50_duration_ms": 28342.155,
-      "p95_duration_ms": 62899.767,
-      "max_duration_ms": 84381.149,
+      "count": 24,
+      "p50_duration_ms": 30901.164,
+      "p95_duration_ms": 49574.233,
+      "max_duration_ms": 90000.936,
       "timeouts": 1
     },
     "budget_exhausted": false,
@@ -628,38 +632,28 @@
         "emptied": []
       },
       "zh": {
-        "dropped": 26,
+        "dropped": 13,
         "labels": {
-          "instruction_zh": 8,
-          "利多": 10,
+          "instruction_zh": 6,
+          "利多": 3,
+          "宜": 1,
           "建議": 1,
-          "目標價": 6,
+          "目標價": 1,
           "看好": 1
         },
         "keys": [
-          "summary",
-          "2330",
-          "2454",
-          "2308",
-          "2383",
-          "2882",
-          "3017",
-          "2368",
-          "2395",
+          "8046",
           "3231",
-          "6446",
           "6669",
-          "1326",
+          "1301",
+          "5880",
+          "4904",
+          "2449",
           "3034",
-          "2615",
-          "2313",
           "2002",
           "2337",
-          "2404",
-          "3533",
-          "2324",
-          "6139",
-          "6415"
+          "2356",
+          "2618"
         ],
         "emptied": []
       },
@@ -674,7 +668,7 @@
     "raw_status": "pass",
     "historical": {
       "status": "stable",
-      "sample_count": 67,
+      "sample_count": 68,
       "min_samples": 3,
       "median_lazy_score": 28.0,
       "p95_lazy_score": 32.0,
@@ -697,8 +691,9 @@
   },
   "sources_status": {
     "translation": "ok",
-    "finmind": "down",
+    "finmind": "partial",
     "yfinance": "ok",
+    "twse": "ok",
     "gemini": "ok",
     "finnhub": "not_used"
   },
@@ -707,9 +702,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 532,
-    "misses": 106,
-    "writes": 106,
+    "hits": 113,
+    "misses": 527,
+    "writes": 527,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -721,9 +716,9 @@
     "would_block": false,
     "block_reasons": [],
     "counts": {
-      "valuation_outlier": 1
+      "valuation_outlier": 2
     },
-    "expected_session": "2026-12-16",
+    "expected_session": "2026-12-17",
     "previous_report_date": "2026-12-17",
     "config_problem": null
   },
