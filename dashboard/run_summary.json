@@ -1,7 +1,7 @@
 {
-  "run_id": "f3666dc2-2b72-4c3d-a907-77d0c5188272",
-  "started_at": "2026-12-21T01:05:34.793686+00:00",
-  "finished_at": "2026-12-21T01:15:38.056950+00:00",
+  "run_id": "0a12bd29-7be9-4b5d-ac53-3861f34a53d3",
+  "started_at": "2026-12-21T03:00:36.901533+00:00",
+  "finished_at": "2026-12-21T03:10:27.642297+00:00",
   "tickers_attempted": [
     "2330",
     "2454",
@@ -235,47 +235,47 @@
   "ai_commentary_count": 0,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 25,
+    "lazy_score": 18,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
-      "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.676,
+      "length_short_rate": 0.019,
+      "self_ref_miss_rate": 0.505,
       "symbol_absent_rate": 0.952,
       "wrong_ticker_rate": 0.0,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.676,
-      "validation_reject_rate": 0.095,
+      "anchor_miss_rate": 0.505,
+      "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
-    "validation_rejects": 10,
+    "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "no_own_reference": 71
+        "no_own_reference": 53
       },
       "names_other_ticker": []
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 26,
+      "lazy_score": 19,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
-        "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.71,
+        "length_short_rate": 0.02,
+        "self_ref_miss_rate": 0.53,
         "symbol_absent_rate": 1.0,
         "wrong_ticker_rate": 0.0,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.71,
-        "validation_reject_rate": 0.1,
+        "anchor_miss_rate": 0.53,
+        "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
-      "validation_rejects": 10,
+      "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "no_own_reference": 71
+          "no_own_reference": 53
         },
         "names_other_ticker": []
       },
@@ -605,10 +605,10 @@
     "batch_count": 11,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 28,
-      "p50_duration_ms": 20078.013,
-      "p95_duration_ms": 36997.034,
-      "max_duration_ms": 39704.665,
+      "count": 30,
+      "p50_duration_ms": 18910.249,
+      "p95_duration_ms": 36098.41,
+      "max_duration_ms": 36387.795,
       "timeouts": 1
     },
     "budget_exhausted": false,
@@ -628,32 +628,35 @@
         "emptied": []
       },
       "zh": {
-        "dropped": 18,
+        "dropped": 23,
         "labels": {
-          "instruction_zh": 4,
+          "instruction_zh": 11,
           "利多": 6,
-          "可期": 2,
-          "宜": 1,
-          "延續": 1,
+          "可期": 1,
           "目標價": 3,
-          "看好": 1
+          "看好": 2
         },
         "keys": [
           "summary",
           "2330",
           "2454",
+          "2317",
+          "3711",
+          "2383",
+          "1303",
+          "2408",
+          "2882",
+          "2382",
           "2059",
           "3017",
-          "6505",
+          "2301",
           "3231",
-          "6446",
-          "2603",
+          "1326",
+          "1301",
           "2801",
           "2002",
-          "6515",
-          "3036",
-          "6531",
-          "2633"
+          "1519",
+          "6805"
         ],
         "emptied": []
       },
@@ -691,9 +694,7 @@
   },
   "sources_status": {
     "translation": "ok",
-    "finmind": "partial",
-    "yfinance": "ok",
-    "twse": "ok",
+    "finmind": "ok",
     "gemini": "ok",
     "finnhub": "not_used"
   },
@@ -702,9 +703,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 0,
-    "misses": 640,
-    "writes": 640,
+    "hits": 533,
+    "misses": 105,
+    "writes": 105,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -719,7 +720,7 @@
       "valuation_outlier": 2
     },
     "expected_session": "2026-12-18",
-    "previous_report_date": "2026-12-18",
+    "previous_report_date": "2026-12-21",
     "config_problem": null
   },
   "data_repo_committed": true
