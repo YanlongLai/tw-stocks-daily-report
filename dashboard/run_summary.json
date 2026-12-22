@@ -1,7 +1,7 @@
 {
-  "run_id": "2ea850a5-bc52-4cbc-aaa7-79d7345d2897",
-  "started_at": "2026-12-22T01:05:22.058214+00:00",
-  "finished_at": "2026-12-22T01:21:39.478520+00:00",
+  "run_id": "3d267089-9448-4845-86de-ec7814d3ad7e",
+  "started_at": "2026-12-22T03:00:34.955110+00:00",
+  "finished_at": "2026-12-22T03:09:55.539136+00:00",
   "tickers_attempted": [
     "2330",
     "2454",
@@ -235,55 +235,49 @@
   "ai_commentary_count": 0,
   "ai_quality": {
     "status": "pass",
-    "lazy_score": 22,
+    "lazy_score": 20,
     "threshold": 60,
     "coverage": 1.0,
     "min_coverage": 0.9,
     "metrics": {
       "length_short_rate": 0.0,
-      "self_ref_miss_rate": 0.61,
+      "self_ref_miss_rate": 0.571,
       "symbol_absent_rate": 1.0,
-      "wrong_ticker_rate": 0.01,
+      "wrong_ticker_rate": 0.0,
       "cross_similarity_rate": 0.0,
-      "anchor_miss_rate": 0.61,
-      "validation_reject_rate": 0.048,
+      "anchor_miss_rate": 0.571,
+      "validation_reject_rate": 0.0,
       "avg_retries": 0.0
     },
-    "validation_rejects": 5,
+    "validation_rejects": 0,
     "self_reference": {
       "by_reason": {
-        "names_other_ticker": 1,
-        "no_own_reference": 63
+        "no_own_reference": 60
       },
-      "names_other_ticker": [
-        "1326"
-      ]
+      "names_other_ticker": []
     },
     "vip": {
       "status": "pass",
-      "lazy_score": 21,
+      "lazy_score": 19,
       "threshold": 60,
       "coverage": 1.0,
       "min_coverage": 1.0,
       "metrics": {
         "length_short_rate": 0.0,
-        "self_ref_miss_rate": 0.59,
+        "self_ref_miss_rate": 0.55,
         "symbol_absent_rate": 1.0,
-        "wrong_ticker_rate": 0.01,
+        "wrong_ticker_rate": 0.0,
         "cross_similarity_rate": 0.0,
-        "anchor_miss_rate": 0.59,
+        "anchor_miss_rate": 0.55,
         "validation_reject_rate": 0.0,
         "avg_retries": 0.0
       },
       "validation_rejects": 0,
       "self_reference": {
         "by_reason": {
-          "names_other_ticker": 1,
-          "no_own_reference": 58
+          "no_own_reference": 55
         },
-        "names_other_ticker": [
-          "1326"
-        ]
+        "names_other_ticker": []
       },
       "market": "tw",
       "requested_tickers": [
@@ -611,10 +605,10 @@
     "batch_count": 11,
     "batch_workers": 2,
     "ai_calls": {
-      "count": 29,
-      "p50_duration_ms": 16910.393,
-      "p95_duration_ms": 43878.237,
-      "max_duration_ms": 49419.841,
+      "count": 27,
+      "p50_duration_ms": 23907.978,
+      "p95_duration_ms": 36399.792,
+      "max_duration_ms": 46300.196,
       "timeouts": 1
     },
     "budget_exhausted": false,
@@ -634,47 +628,45 @@
         "emptied": []
       },
       "zh": {
-        "dropped": 26,
+        "dropped": 20,
         "labels": {
-          "instruction_zh": 17,
+          "instruction_zh": 12,
           "利多": 2,
-          "目標價": 5,
-          "看好": 2
+          "可望": 1,
+          "可期": 2,
+          "目標價": 3
         },
         "keys": [
           "summary",
-          "2330",
-          "1303",
-          "3443",
-          "2327",
-          "6505",
-          "2884",
-          "2357",
-          "2059",
+          "3711",
+          "2881",
+          "3017",
+          "7769",
+          "2883",
           "1216",
+          "2360",
           "4904",
+          "1301",
           "1326",
-          "4958",
           "8046",
-          "2207",
-          "2801",
           "2002",
-          "3034",
-          "3665",
           "3036",
-          "2409",
-          "6239"
+          "1590",
+          "6213",
+          "3702",
+          "6239",
+          "1504",
+          "6415"
         ],
         "emptied": []
       },
       "en": {
-        "dropped": 2,
+        "dropped": 1,
         "labels": {
-          "target_price": 2
+          "target_price": 1
         },
         "keys": [
-          "1301",
-          "6415"
+          "1326"
         ],
         "emptied": []
       }
@@ -683,7 +675,7 @@
     "raw_status": "pass",
     "historical": {
       "status": "stable",
-      "sample_count": 72,
+      "sample_count": 73,
       "min_samples": 3,
       "median_lazy_score": 27.0,
       "p95_lazy_score": 32.0,
@@ -706,9 +698,7 @@
   },
   "sources_status": {
     "translation": "not_used",
-    "finmind": "partial",
-    "yfinance": "ok",
-    "twse": "partial",
+    "finmind": "ok",
     "gemini": "ok",
     "finnhub": "not_used"
   },
@@ -717,9 +707,9 @@
     "enabled": true,
     "disabled": false,
     "disabled_reason": null,
-    "hits": 0,
-    "misses": 640,
-    "writes": 639,
+    "hits": 532,
+    "misses": 106,
+    "writes": 106,
     "skipped_writes": 0,
     "skip_reasons": {},
     "read_errors": 0
@@ -734,7 +724,7 @@
       "valuation_outlier": 2
     },
     "expected_session": "2026-12-21",
-    "previous_report_date": "2026-12-21",
+    "previous_report_date": "2026-12-22",
     "config_problem": null
   },
   "data_repo_committed": true
