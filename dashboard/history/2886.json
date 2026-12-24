@@ -1,4 +1,4 @@
-{"schema_version":"price-history-v1","market":"tw","symbol":"2886","as_of":"2026-12-23","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":962},"bars":[
+{"schema_version":"price-history-v1","market":"tw","symbol":"2886","as_of":"2026-12-23","bar_count":756,"fields":["date","open","high","low","close","volume","ma20","ma60","ma200"],"moving_averages":{"type":"simple","source":"close","periods":[20,60,200],"lookback_bars":961},"bars":[
 ["2023-11-13",38.45,38.7,38.2,38.5,10603223,37.76,37.19,35.82],
 ["2023-11-14",38.55,38.6,38.3,38.55,9456452,37.75,37.24,35.86],
 ["2023-11-15",38.65,38.9,38.5,38.9,24106277,37.75,37.29,35.89],
@@ -755,4 +755,4 @@
 ["2026-12-21",44.85,45.25,44.25,44.35,135257535,47.46,50.66,45.97],
 ["2026-12-22",44.35,44.55,42.2,42.2,159536309,46.82,50.53,45.98],
 ["2026-12-23",42.2,43.1,41.3,42.7,144484964,46.47,50.4,46.0]
-],"content_hash":"5a7eebbae2d31419c6100363a634a86c7c1ac9a5fc3c3b7e34a1613b6c8699d0"}
+],"content_hash":"266e0814f842d0cd6ad09190faa386589d29d5169b24f46c537eb2807291d228"}

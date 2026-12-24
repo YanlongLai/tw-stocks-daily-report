@@ -296,6 +296,7 @@
         "foreign_5d": { "type": ["integer", "null"], "description": "Foreign investor 5-day net (thousand shares)" },
         "trust_5d": { "type": ["integer", "null"], "description": "Trust fund 5-day net (thousand shares)" },
         "dealer_5d": { "type": ["integer", "null"], "description": "Dealer 5-day net (thousand shares)" },
+        "flow_date": { "type": ["string", "null"], "format": "date", "description": "Last session the flow figures and streaks include; the price date or the session before it. Optional." },
         "margin_balance": { "type": ["integer", "null"] },
         "short_balance": { "type": ["integer", "null"] }
       }
