@@ -1,11 +1,11 @@
 {
-  "hash": "37b202f26662ab097e2e01507c1916824f61060b93d4b678fcbab67137fd6d6d",
+  "hash": "2591023e816b02f62313dff06b48a19d2db5d1fd092e872886eb7260d8337634",
   "schema_version": "1.2.0",
-  "report_date": "2026-12-24",
-  "generated_at_utc": "2026-12-26T20:03:39Z",
-  "publication_slot": "tw-final",
-  "publication_revision": 2,
-  "publication_run_id": "a6254382-7caf-4b6c-ac9e-4b286d038833",
-  "data_url_v2": "dashboard/data-37b202f26662.json",
+  "report_date": "2026-12-28",
+  "generated_at_utc": "2026-12-28T01:10:49Z",
+  "publication_slot": "tw-open",
+  "publication_revision": 1,
+  "publication_run_id": "5278b7b4-1d5d-4c26-89aa-7f2212a60251",
+  "data_url_v2": "dashboard/data-2591023e816b.json",
   "data_url": "dashboard/data.json"
 }
